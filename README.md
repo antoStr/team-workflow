@@ -302,6 +302,8 @@ archives old history into weekly journals.
 
 **If team-workflow saves you a "fixed!" that was not fixed, ⭐ star the repo so others find it.**
 
+Made by [antoStr](https://antostr.com/), freelance full-stack developer.
+
 MIT License ([LICENSE](LICENSE)). Imported third-party resources keep their own licenses ([NOTICE](skills/team/library/NOTICE.md)).
 
 <sub><b>team-workflow v2.5.4</b></sub>

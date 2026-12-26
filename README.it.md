@@ -302,6 +302,8 @@ archivia la storia vecchia in diari settimanali.
 
 **Se team-workflow ti ha evitato un "risolto!" che non era risolto, ⭐ metti una stella al repo così lo trovano anche altri.**
 
+Fatto da [antoStr](https://antostr.com/it/), sviluppatore full-stack freelance.
+
 Licenza MIT ([LICENSE](LICENSE)). Le risorse di terze parti importate mantengono le loro licenze ([NOTICE](skills/team/library/NOTICE.md)).
 
 <sub><b>team-workflow v2.5.4</b></sub>
